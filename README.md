@@ -52,7 +52,7 @@ Master in Computer Science
 
 ## ‎‏‏‎ ‎  
 ### ‎‏‏‎ ‎  
-<p align="center"><img src="./media/ah-logo.gif?raw=true"/></p>
+<p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Ahold_Delhaize.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"/></p>
 <a href="https://www.aholddelhaize.com/brands/">
   <p align="center">Ahold Delhaize</p>
 </a>
