@@ -117,6 +117,7 @@ Master in Computer Science
 ![Unreal Engine](https://img.shields.io/badge/-Unreal%20Engine-313131?style=for-the-badge&logo=unreal-engine&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL-313131?style=for-the-badge&logo=opengl)
 ![OpenCV](https://img.shields.io/badge/OpenCV-313131?style=for-the-badge&logo=OpenCV&logoColor=orange)
-
+<!--
 ##
-![Levan's GitHub stats](https://github-readme-stats.vercel.app/api?username=levankhelo&show_icons=true&theme=gruvbox&custom_title=Levan's%20Public%20stats&hide=reviews)
+ ![Levan's GitHub stats](https://github-readme-stats.vercel.app/api?username=levankhelo&show_icons=true&theme=gruvbox&custom_title=Levan's%20Public%20stats&hide=reviews) 
+ -->
