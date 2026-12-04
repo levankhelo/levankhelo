@@ -4,7 +4,8 @@ Check out [My Webpage](https://levankhelo.com) for more information
 
 ## About me
 ### I Am
-**Software**, **System**, and **DevOps** **Engineer** with over **11 years** of experience in the field.    
+**Software**, **System**, and **Data DevOps** **Engineer** with over **13 years** of experience in the field.    
+**WCA Region Lead** and **Head of Data DevOps practice**
   
 Passionate About:
 > - 👾 Coding
@@ -16,7 +17,6 @@ Passionate About:
  **Lead Systems Engineer** at [**EPAM**](https://www.epam.com/).
 ### 🎓 Education
 Master in Computer Science
-> Pursuing **PhD**
 
 ## 🏘️ Companies  
 ### ‎‏‏‎ ‎  
@@ -28,7 +28,7 @@ Master in Computer Science
 
 ## ‎‏‏‎ ‎  
 ### ‎‏‏‎ ‎  
-<p align="center"><img height="125px"  src="https://pnptc-media.s3.amazonaws.com/images/NATIX.max-500x500.png"/></p>
+<p align="center"><img height="125px"  src="https://files.swissborg.com/product/wealth-app/assets/ic_crypto_natix.png"/></p>
 <a href="https://www.natix.io">
   <p align="center">NATIX</p>
 </a>
@@ -52,7 +52,7 @@ Master in Computer Science
 
 ## ‎‏‏‎ ‎  
 ### ‎‏‏‎ ‎  
-<p align="center"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Ahold_Delhaize.svg/188px-Ahold_Delhaize.svg.png?20221018210422"/></p>
+<p align="center"><img src="./media/ah-logo.gif?raw=true"/></p>
 <a href="https://www.aholddelhaize.com/brands/">
   <p align="center">Ahold Delhaize</p>
 </a>
